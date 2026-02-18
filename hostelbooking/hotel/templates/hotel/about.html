@@ -1,0 +1,167 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - HostelBooking</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="{% static 'hotel/hotel.css' %}" rel="stylesheet">
+    <link href="{% static 'hotel/pages.css' %}" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/"><i class="fas fa-hotel"></i> HostelBooking</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/hostels">Hostels</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/login">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+        <div class="container">
+            <h1>About HostelBooking</h1>
+            <p>Learn more about our mission and story</p>
+        </div>
+    </div>
+
+    <!-- About Content -->
+    <div class="container my-5">
+        <!-- Our Story -->
+        <section class="mb-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Our Story" class="img-fluid rounded" style="box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="mb-3">Our Story</h2>
+                    <p>HostelBooking was founded in 2026 by Nehemiah Kiplagat with a powerful mission: to help students book hostels safely and affordably while avoiding fraudulent accommodations. We recognized that many students struggle to find trustworthy hostel accommodations, often falling victim to scams and overpriced deals.</p>
+                    <p>What started as a solution to protect students has grown into a platform trusted by thousands of travelers worldwide. We're committed to making hostel booking transparent, secure, and accessible to everyone. Our platform connects verified hostel owners with students and travelers who deserve honest, quality accommodations at fair prices.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Mission -->
+        <section class="mb-5 bg-light p-5 rounded">
+            <h2 class="text-center mb-4">Our Mission</h2>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <h5><i class="fas fa-shield-alt text-primary"></i> Protect Students</h5>
+                    <p>We help students find safe, verified hostel accommodations and avoid fraudulent deals and scams.</p>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <h5><i class="fas fa-check-circle text-success"></i> Verify Hostels</h5>
+                    <p>All hostels on our platform are verified to ensure quality standards and honest pricing.</p>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <h5><i class="fas fa-users text-danger"></i> Build Community</h5>
+                    <p>Connecting thousands of trusted travelers and hostel owners in one safe platform.</p>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <h5><i class="fas fa-heart text-warning"></i> Fair Pricing</h5>
+                    <p>We ensure hostel owners charge fair prices and travelers get honest value for their money.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team -->
+        <section class="mb-5">
+            <h2 class="text-center mb-4">Meet Our Team</h2>
+            <div class="row">
+                <div class="col-md-4 text-center mb-4">
+                    <h5>Nehemiah Kiplagat</h5>
+                    <p class="text-muted">Founder & CEO</p>
+                    <div class="mt-3">
+                        <p class="mb-2"><strong>Contact:</strong></p>
+                        <p>📱 <a href="tel:+254748711776" style="color: #667eea; text-decoration: none;">+254 748711776</a></p>
+                        <p>✉️ <a href="mailto:nehemiahkipagat@gmail.com" style="color: #667eea; text-decoration: none;">nehemiahkipagat@gmail.com</a></p>
+                        <p>📸 <a href="https://instagram.com/nenasjon5" target="_blank" style="color: #667eea; text-decoration: none;">@nenasjon5</a></p>
+                    </div>
+                </div>
+               <div class="col-md-4 text-center mb-4">
+                    <h5>winnie rotich</h5>
+                    <p class="text-muted">Founder & CEO</p>
+                    <div class="mt-3">
+                        <p class="mb-2"><strong>Contact:</strong></p>
+                        <p>📱 <a href="tel:+25496457210" style="color: #667eea; text-decoration: none;">+254 96457210</a></p>
+                        <p>✉️ <a href="mailto:rotichwinnie@gmail.com" style="color: #667eea; text-decoration: none;">rotichwinnie@gmail.com</a></p>
+                        <p>📸 <a href="https://instagram.com/jepchrichri397" target="_blank" style="color: #667eea; text-decoration: none;">@jepchrichri397</a></p>
+                    </div>
+                </div>
+               
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section class="mb-5 bg-primary text-white p-5 rounded">
+            <div class="row text-center">
+                <div class="col-md-3 mb-3">
+                    <h3>10,000+</h3>
+                    <p>Trusted Users</p>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h3>500+</h3>
+                    <p>Verified Hostels</p>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h3>150+</h3>
+                    <p>Countries</p>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h3>4.8★</h3>
+                    <p>Average Rating</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>HostelBooking</h5>
+                    <p>Trusted by thousands of students and travelers. Founded in 2026 by Nehemiah Kiplagat to help you find safe, affordable hostel accommodations.</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Contact the Founder</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="tel:+254748711776" class="text-light"><i class="fas fa-phone"></i> +254 748711776</a></li>
+                        <li><a href="mailto:nehemiahkipagat@gmail.com" class="text-light"><i class="fas fa-envelope"></i> nehemiahkipagat@gmail.com</a></li>
+                        <li><a href="https://instagram.com/nenasjon5" target="_blank" class="text-light"><i class="fab fa-instagram"></i> @nenasjon5</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/" class="text-light">Home</a></li>
+                        <li><a href="/about" class="text-light">About</a></li>
+                        <li><a href="/contact" class="text-light">Contact</a></li>
+                        <li><a href="/hostels" class="text-light">Hostels</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2026 HostelBooking. Founded by Nehemiah Kiplagat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{% static 'hotel/hotel.js' %}"></script>
+</body>
+</html>

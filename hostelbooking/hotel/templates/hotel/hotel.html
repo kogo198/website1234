@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Booking - Find Your Perfect Stay</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="{% static 'hotel/hotel.css' %}" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/"><i class="fas fa-hotel"></i> HostelBooking</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/hostels">Hostels</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/login">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Find Your Perfect Hostel</h1>
+            <p class="lead">Book affordable and comfortable stays worldwide</p>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Why Choose HostelBooking?</h2>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="text-center">
+                        <div class="trust-icon mb-3">
+                            <i class="fas fa-shield-alt fa-3x text-primary"></i>
+                        </div>
+                        <h5>Secure Booking</h5>
+                        <p class="text-muted">Your payments and personal information are fully protected with bank-level security.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="text-center">
+                        <div class="trust-icon mb-3">
+                            <i class="fas fa-users fa-3x text-success"></i>
+                        </div>
+                        <h5>10,000+ Happy clientss</h5>
+                        <p class="text-muted">Join thousands of satisfied customers who trust us for their hostel bookings country wide.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="text-center">
+                        <div class="trust-icon mb-3">
+                            <i class="fas fa-clock fa-3x text-warning"></i>
+                        </div>
+                        <h5>24/7 Support</h5>
+                        <p class="text-muted">Our customer support team is available around the clock to assist you anytime.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="text-center">
+                        <div class="trust-icon mb-3">
+                            <i class="fas fa-award fa-3x text-danger"></i>
+                        </div>
+                        <h5>Best Price Guarantee</h5>
+                        <p class="text-muted">We offer the best rates and guarantee you'll find cheaper prices elsewhere.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-lg-4 mb-4">
+                    <div class="text-center">
+                        <div class="trust-icon mb-3">
+                            <i class="fas fa-globe fa-3x text-info"></i>
+                        </div>
+                        <h5>kenya Network</h5>
+                        <p class="text-muted">Access to hostels in over 150 hostels in kirinyanga with verified reviews and photos.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="text-center">
+                        <div class="trust-icon mb-3">
+                            <i class="fas fa-handshake fa-3x text-secondary"></i>
+                        </div>
+                        <h5>Trusted Partnerships</h5>
+                        <p class="text-muted">We partner with certified hostels and maintain high quality standards.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="text-center">
+                        <div class="trust-icon mb-3">
+                            <i class="fas fa-mobile-alt fa-3x text-dark"></i>
+                        </div>
+                        <h5>Easy Booking</h5>
+                        <p class="text-muted">Book your perfect hostel stay in just a few clicks with our user-friendly platform.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>HostelBooking</h5>
+                    <p>Trusted by thousands of students and travelers. Founded in 2026 by Nehemiah Kiplagat to help you find safe, affordable hostel accommodations.</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Contact the Founder</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="tel:+254748711776" class="text-light"><i class="fas fa-phone"></i> +254 748711776</a></li>
+                        <li><a href="mailto:nehemiahkipagat@gmail.com" class="text-light"><i class="fas fa-envelope"></i> nehemiahkipagat@gmail.com</a></li>
+                        <li><a href="https://instagram.com/nenasjon5" target="_blank" class="text-light"><i class="fab fa-instagram"></i> @nenasjon5</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/" class="text-light">Home</a></li>
+                        <li><a href="/about" class="text-light">About</a></li>
+                        <li><a href="/contact" class="text-light">Contact</a></li>
+                        <li><a href="/hostels" class="text-light">Hostels</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2026 HostelBooking. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{% static 'hotel/hotel.js' %}"></script>
+</body>
+</html>
